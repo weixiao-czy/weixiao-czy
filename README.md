@@ -18,14 +18,15 @@
 <!-- PINNED_START -->
 <div align="center">
   <a href="https://github.com/weixiao-czy/data_base_agent"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=weixiao-czy&repo=data_base_agent&theme=tokyonight&hide_border=true" alt="data_base_agent" /></a>
+  <a href="https://github.com/weixiao-czy/RotaInk"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=weixiao-czy&repo=RotaInk&theme=tokyonight&hide_border=true" alt="RotaInk" /></a>
 </div>
 <!-- PINNED_END -->
 
 ### ⚡ Recent Updates | 最近活跃仓库
 <!-- RECENT_START -->
-- **[RotaInk](https://github.com/weixiao-czy/RotaInk)** `JavaScript` (⭐ 0) — Turn a row of shifts into a calendar. Offline roster editor, .ics reminders, optional OpenAI chat and a built-in MCP server. English and 中文. *(更新于 2026-12-19)*
+- **[weixiao-czy.github.io](https://github.com/weixiao-czy/weixiao-czy.github.io)** `HTML` (⭐ 0) — A website of myself *(更新于 2026-12-20)*
 - **[weixiao-czy](https://github.com/weixiao-czy/weixiao-czy)** `Python` (⭐ 0) — my profile *(更新于 2026-12-19)*
-- **[weixiao-czy.github.io](https://github.com/weixiao-czy/weixiao-czy.github.io)** `HTML` (⭐ 0) — A website of myself *(更新于 2026-12-19)*
+- **[RotaInk](https://github.com/weixiao-czy/RotaInk)** `JavaScript` (⭐ 0) — Turn a row of shifts into a calendar. Offline roster editor, .ics reminders, optional OpenAI chat and a built-in MCP server. English and 中文. *(更新于 2026-12-19)*
 - **[data_base_agent](https://github.com/weixiao-czy/data_base_agent)** `Python` (⭐ 5) — 一款为中国大学学生提供的图书馆文献数据库检索agent工具 *(更新于 2026-10-25)*
 <!-- RECENT_END -->
 
