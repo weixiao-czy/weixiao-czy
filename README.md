@@ -19,15 +19,16 @@
 <div align="center">
   <a href="https://github.com/weixiao-czy/data_base_agent"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=weixiao-czy&repo=data_base_agent&theme=tokyonight&hide_border=true" alt="data_base_agent" /></a>
   <a href="https://github.com/weixiao-czy/RotaInk"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=weixiao-czy&repo=RotaInk&theme=tokyonight&hide_border=true" alt="RotaInk" /></a>
+  <a href="https://github.com/weixiao-czy/SpeechTrace"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=weixiao-czy&repo=SpeechTrace&theme=tokyonight&hide_border=true" alt="SpeechTrace" /></a>
 </div>
 <!-- PINNED_END -->
 
 ### ⚡ Recent Updates | 最近活跃仓库
 <!-- RECENT_START -->
+- **[zuoyouju-vision](https://github.com/weixiao-czy/zuoyouju-vision)** `Python` (⭐ 0) — 座有据｜图书馆座位三态分类、系统架构与 ARM CPU 上的 NCNN 混合精度推理 *(更新于 2026-12-21)*
+- **[weixiao-czy.github.io](https://github.com/weixiao-czy/weixiao-czy.github.io)** `HTML` (⭐ 0) — A website of myself *(更新于 2026-12-21)*
+- **[weixiao-czy](https://github.com/weixiao-czy/weixiao-czy)** `Python` (⭐ 0) — my profile *(更新于 2026-12-21)*
 - **[SpeechTrace](https://github.com/weixiao-czy/SpeechTrace)** `Python` (⭐ 1) — Find missing audio in speech pipelines. Align reference and capture waveforms, inspect dropouts, and compare builds locally on Windows with a desktop UI and MCP server. *(更新于 2026-12-21)*
-- **[weixiao-czy](https://github.com/weixiao-czy/weixiao-czy)** `Python` (⭐ 0) — my profile *(更新于 2026-12-20)*
-- **[weixiao-czy.github.io](https://github.com/weixiao-czy/weixiao-czy.github.io)** `HTML` (⭐ 0) — A website of myself *(更新于 2026-12-20)*
-- **[RotaInk](https://github.com/weixiao-czy/RotaInk)** `JavaScript` (⭐ 1) — Turn a row of shifts into a calendar. Offline roster editor, .ics reminders, optional OpenAI chat and a built-in MCP server. English and 中文. *(更新于 2026-12-19)*
 <!-- RECENT_END -->
 
 ---
