@@ -18,8 +18,6 @@
 <!-- PINNED_START -->
 <div align="center">
   <a href="https://github.com/weixiao-czy/data_base_agent"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=weixiao-czy&repo=data_base_agent&theme=tokyonight&hide_border=true" alt="data_base_agent" /></a>
-  <a href="https://github.com/weixiao-czy/RotaInk"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=weixiao-czy&repo=RotaInk&theme=tokyonight&hide_border=true" alt="RotaInk" /></a>
-  <a href="https://github.com/weixiao-czy/SpeechTrace"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=weixiao-czy&repo=SpeechTrace&theme=tokyonight&hide_border=true" alt="SpeechTrace" /></a>
   <a href="https://github.com/weixiao-czy/zuoyouju-vision"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=weixiao-czy&repo=zuoyouju-vision&theme=tokyonight&hide_border=true" alt="zuoyouju-vision" /></a>
 </div>
 <!-- PINNED_END -->
