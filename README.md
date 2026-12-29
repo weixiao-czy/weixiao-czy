@@ -24,10 +24,10 @@
 
 ### ⚡ Recent Updates | 最近活跃仓库
 <!-- RECENT_START -->
-- **[LiteratureAgent](https://github.com/weixiao-czy/LiteratureAgent)** `Go` (⭐ 5) — 一款为中国大学学生提供的图书馆文献数据库检索agent工具 *(更新于 2026-12-29)*
+- **[zuoyouju-vision](https://github.com/weixiao-czy/zuoyouju-vision)** `Python` (⭐ 1) — 座有据｜固定机位识别图书馆座位状态，区分空座、仅有物品和有人。ZuoYouJu Vision classifies library seats from a fixed camera. Includes ROI calibration, YOLO11 weights and fine-tuning, belongings review, and mixed-precision CPU inference with NCNN. *(更新于 2026-12-29)*
 - **[weixiao-czy](https://github.com/weixiao-czy/weixiao-czy)** `Python` (⭐ 0) — my profile *(更新于 2026-12-29)*
+- **[LiteratureAgent](https://github.com/weixiao-czy/LiteratureAgent)** `Go` (⭐ 5) — 一款为中国大学学生提供的图书馆文献数据库检索agent工具 *(更新于 2026-12-29)*
 - **[weixiao-czy.github.io](https://github.com/weixiao-czy/weixiao-czy.github.io)** `HTML` (⭐ 0) — A website of myself *(更新于 2026-12-28)*
-- **[zuoyouju-vision](https://github.com/weixiao-czy/zuoyouju-vision)** `Python` (⭐ 1) — 座有据｜固定机位下的图书馆座位状态识别。提供座位 ROI 自动标定工具、YOLO11 三分类模型权重与微调代码、物品专项复核方法及基于 NCNN 的 CPU 混合精度推理实现。 *(更新于 2026-12-22)*
 <!-- RECENT_END -->
 
 ---
